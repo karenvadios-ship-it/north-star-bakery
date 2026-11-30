@@ -1,0 +1,134 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>North Star Bakery | Contact</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>North Star Bakery</h1>
+        <p>Freshly baked with love for our community.</p>
+
+        <nav aria-label="Primary">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <h2>Contact North Star Bakery</h2>
+        <p>
+            Have a question or want to request a preorder?
+            Fill out the form below!
+        </p>
+
+        <section>
+            <h3>Visit Our Bakery</h3>
+            <p>Location: 123 Main Street, Minneapolis, MN</p>
+            <p>Monday-Friday: 7:00 AM - 5:00 PM</p>
+            <p>Saturday-Sunday: 8:00 AM - 3:00 PM</p>
+
+            <img src="bakery-storefront_c.png"
+                 alt="Front entrance of North Star Bakery">
+        </section>
+
+        <section>
+            <h3>Inquiry and Preorder Form</h3>
+
+            <form action="#" method="get">
+                <fieldset>
+                    <legend>Your Contact Information</legend>
+
+                    <p>
+                        <label for="customer-name">
+                            Full Name:
+                        </label>
+                        <input type="text"
+                               id="customer-name"
+                               name="customer-name"
+                               required>
+                    </p>
+
+                    <p>
+                        <label for="customer-email">
+                            Email Address:
+                        </label>
+                        <input type="email"
+                               id="customer-email"
+                               name="customer-email"
+                               required>
+                    </p>
+
+                    <p>
+                        <label for="customer-phone">
+                            Phone Number:
+                        </label>
+                        <input type="tel"
+                               id="customer-phone"
+                               name="customer-phone">
+                    </p>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Inquiry Details</legend>
+
+                    <p>
+                        <label for="request-type">
+                            Type of Request:
+                        </label>
+                        <select id="request-type"
+                                name="request-type"
+                                required>
+                            <option value="">
+                                Select an option
+                            </option>
+                            <option value="question">
+                                General Question
+                            </option>
+                            <option value="preorder">
+                                Preorder Request
+                            </option>
+                        </select>
+                    </p>
+
+                    <p>
+                        <label for="pickup-date">
+                            Preferred Pickup Date:
+                        </label>
+                        <input type="date"
+                               id="pickup-date"
+                               name="pickup-date">
+                    </p>
+
+                    <p>
+                        <label for="message">
+                            Your Message:
+                        </label>
+                        <textarea id="message"
+                                  name="message"
+                                  rows="5"
+                                  required
+                                  minlength="10"></textarea>
+                    </p>
+                </fieldset>
+
+                <button type="submit">
+                    Submit Request
+                </button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>North Star Bakery - Made with love.</p>
+    </footer>
+</body>
+</html>
