@@ -43,7 +43,8 @@
         <section>
             <h3>Inquiry and Preorder Form</h3>
 
-            <form action="#" method="get">
+            
+<form id="contact-form" novalidate>
                 <fieldset>
                     <legend>Your Contact Information</legend>
 
@@ -55,6 +56,9 @@
                                id="customer-name"
                                name="customer-name"
                                required>
+
+<small id="name-error" aria-live="polite"></small>
+
                     </p>
 
                     <p>
@@ -65,6 +69,9 @@
                                id="customer-email"
                                name="customer-email"
                                required>
+
+<small id="email-error" aria-live="polite"></small>
+
                     </p>
 
                     <p>
@@ -130,5 +137,8 @@
     <footer>
         <p>North Star Bakery - Made with love.</p>
     </footer>
+
+<script src="form-validation.js"></script>
+
 </body>
 </html>
